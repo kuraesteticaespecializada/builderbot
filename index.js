@@ -1,6 +1,6 @@
-const { createBot, createProvider, createFlow, addKeyword } = require('@builderbot/bot')
-const { JsonFileDB: Database } = require('@builderbot/database-json')
-const { BaileysProvider: Provider } = require('@builderbot/provider-baileys')
+import { createBot, createProvider, createFlow, addKeyword } from '@builderbot/bot'
+import { JsonFileDB as Database } from '@builderbot/database-json'
+import { BaileysProvider as Provider } from '@builderbot/provider-baileys'
 
 const PORT = process.env.PORT ?? 3008
 
@@ -24,4 +24,4 @@ const main = async () => {
     httpServer(+PORT)
 }
 
-main()
+await main()
